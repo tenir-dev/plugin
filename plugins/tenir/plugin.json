@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "The Tenir Authors"
+  },
+  "description": "Ask Tenir, from your coding agent, to keep what you build running on your team's own Kubernetes cluster. You approve on GitHub.",
+  "homepage": "https://tenir.dev",
+  "keywords": [
+    "kubernetes",
+    "agents",
+    "deployment",
+    "operations"
+  ],
+  "license": "Apache-2.0",
+  "name": "tenir",
+  "repository": "https://github.com/tenir-dev/tenir",
+  "version": "0.9.0"
+}

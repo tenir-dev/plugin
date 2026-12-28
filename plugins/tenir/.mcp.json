@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tenir": {
+      "args": [
+        "mcp"
+      ],
+      "command": "tenir"
+    }
+  }
+}

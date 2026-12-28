@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "Tenir"
+  },
+  "name": "tenir",
+  "plugins": [
+    {
+      "category": "Developer Tools",
+      "name": "tenir",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/tenir",
+        "source": "local"
+      }
+    }
+  ]
+}
