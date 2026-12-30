@@ -1,6 +1,6 @@
 {
   "author": {
-    "name": "The Tenir Authors"
+    "name": "Tenir Dev GmbH"
   },
   "description": "Ask Tenir, from your coding agent, to keep what you build running on your team's own Kubernetes cluster. You approve on GitHub.",
   "homepage": "https://tenir.dev",
@@ -10,7 +10,7 @@
     "deployment",
     "operations"
   ],
-  "license": "Apache-2.0",
+  "license": "LicenseRef-Tenir",
   "name": "tenir",
   "repository": "https://github.com/tenir-dev/tenir",
   "version": "0.9.0"

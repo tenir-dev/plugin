@@ -2,7 +2,7 @@
   "description": "Ask Tenir, from your coding agent, to keep what you build running on your team's own Kubernetes cluster. You approve on GitHub.",
   "name": "tenir",
   "owner": {
-    "name": "The Tenir Authors"
+    "name": "Tenir Dev GmbH"
   },
   "plugins": [
     {

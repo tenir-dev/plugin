@@ -6,4 +6,6 @@ It holds four short skills and the entry of one local server, the command `tenir
 
 [Tenir from your coding agent](https://github.com/tenir-dev/tenir/blob/main/docs/guides/coding-agent.md) has the steps to install it in Claude Code, Codex, Cursor and OpenCode, and what to say then.
 
-Every file but this one is written from one source in [tenir-dev/tenir](https://github.com/tenir-dev/tenir), so changes go there.
+## Licence
+
+Copyright 2026 Tenir Dev GmbH. All rights reserved. This package belongs to Tenir, and may be used only under an agreement with Tenir Dev GmbH: see [LICENSE](LICENSE). Questions go to [contact@tenir.dev](mailto:contact@tenir.dev).
