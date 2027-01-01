@@ -7,6 +7,6 @@ Call the tool `guide` of the MCP server `tenir` with the topic `onboard`, and fo
 
 The guide comes with the installed `tenir`, so it always fits that release. Do not go by what you remember of Tenir instead.
 
-If `tenir` is not installed, say so, and stop there. It has no public download at the moment: the person gets it by writing to contact@tenir.dev.
+If `tenir` is not installed, say so. It comes with the person's Tenir account, so they install it themselves: on https://accounts.tenir.dev/install, the first command. Wait until they say that it is there.
 
-Then go on with `tenir guide onboard`: it signs the person in on the way. If `tenir` does not know the command `guide`, it is an earlier release: the person gets the newest at contact@tenir.dev. If it still does not know it then, the release that has it is not out yet: say so, and stop there.
+Then go on with `tenir guide onboard`: it signs the person in on the way.

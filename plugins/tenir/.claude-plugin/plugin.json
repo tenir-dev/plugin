@@ -12,6 +12,6 @@
   ],
   "license": "LicenseRef-Tenir",
   "name": "tenir",
-  "repository": "https://github.com/tenir-dev/tenir",
-  "version": "0.9.0"
+  "repository": "https://github.com/tenir-dev/plugin",
+  "version": "0.10.0"
 }
